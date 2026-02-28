@@ -1,25 +1,20 @@
 {
   "schemaVersion": 1,
-  "id": "odinaddon",
+  "id": "superfunnymelodymessage",
   "version": "${version}",
-  "name": "OdinAddon",
+  "name": "Super Funny Melody Message",
   "description": "",
-  "authors": [],
+  "authors": ["Yqloss"],
   "contact": {},
-  "license": "BSD-3-Clause",
-  "icon": "assets/odinaddon/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
       {
         "adapter": "kotlin",
-        "value": "com.odtheking.odinaddon.OdinAddon"
+        "value": "net.yqloss.awdawdawdawd.OdinAddon"
       }
     ]
   },
-  "mixins": [
-    "odinaddon.mixins.json"
-  ],
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": ">=${fabric_api_version}",
