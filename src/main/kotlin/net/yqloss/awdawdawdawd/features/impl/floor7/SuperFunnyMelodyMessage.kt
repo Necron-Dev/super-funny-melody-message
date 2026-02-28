@@ -1,33 +1,18 @@
-package net.yqloss.awdawdawdawd.features.impl.skyblock
+package net.yqloss.awdawdawdawd.features.impl.floor7
 
-import com.odtheking.odin.clickgui.settings.Setting.Companion.withDependency
-import com.odtheking.odin.clickgui.settings.impl.BooleanSetting
 import com.odtheking.odin.clickgui.settings.impl.StringSetting
-import com.odtheking.odin.events.ChatPacketEvent
 import com.odtheking.odin.events.TerminalEvent
-import com.odtheking.odin.events.WorldEvent
 import com.odtheking.odin.events.core.on
 import com.odtheking.odin.events.core.onReceive
 import com.odtheking.odin.features.Module
 import com.odtheking.odin.features.impl.floor7.termsim.TermSimGUI
-import com.odtheking.odin.features.impl.render.ClickGUIModule
-import com.odtheking.odin.utils.equalsOneOf
-import com.odtheking.odin.utils.network.WebUtils.gson
-import com.odtheking.odin.utils.network.webSocket
-import com.odtheking.odin.utils.render.getStringWidth
-import com.odtheking.odin.utils.render.textDim
 import com.odtheking.odin.utils.sendCommand
-import com.odtheking.odin.utils.skyblock.LocationUtils
 import com.odtheking.odin.utils.skyblock.dungeon.DungeonUtils
 import com.odtheking.odin.utils.skyblock.dungeon.M7Phases
 import com.odtheking.odin.utils.skyblock.dungeon.terminals.TerminalTypes
 import com.odtheking.odin.utils.skyblock.dungeon.terminals.TerminalUtils
-import net.minecraft.client.gui.GuiGraphics
 import net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket
 import net.minecraft.world.item.Items
-import java.util.concurrent.ConcurrentHashMap
-import kotlin.collections.component1
-import kotlin.collections.component2
 
 object SuperFunnyMelodyMessage : Module(
   name = "Super Funny Melody Message",
